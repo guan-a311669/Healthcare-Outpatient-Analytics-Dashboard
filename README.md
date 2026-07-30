@@ -63,6 +63,28 @@ This dashboard helps healthcare administrators quickly monitor operational perfo
 
 ---
 
+## 🚀 Live Dashboard
+
+👉 **View Interactive Dashboard**
+
+https://app.powerbi.com/links/_Y1uWN7aIF?ctid=06e69d4f-59a1-4a34-9575-18d98d8b04ab&pbi_source=linkShare
+
+---
+
 ## 📷 Dashboard Preview
 
-*(Screenshots will be added here.)*
+### 🌍 Executive Overview
+
+![Executive Overview](全台醫療總覽.png)
+
+---
+
+### 🏥 Hospital Analysis
+
+![Hospital Analysis](醫院分析（互動）.png)
+
+---
+
+### 👨‍⚕️ Physician Analysis
+
+![Physician Analysis](醫師人力與門診負荷分析.png)
