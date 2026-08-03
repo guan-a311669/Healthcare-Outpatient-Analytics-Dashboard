@@ -1,90 +1,106 @@
-# 🏥 Healthcare Outpatient Analytics Dashboard
+# Healthcare Outpatient Analytics Dashboard
 
-## 📌 Project Overview
+An interactive Power BI dashboard that transforms Taiwan outpatient healthcare data into actionable business intelligence for hospital administrators, department managers, and policy analysts.
 
-This project demonstrates how Power BI can be used to transform healthcare outpatient data into an interactive business intelligence dashboard.
-
-The dashboard provides decision-makers with clear insights into hospital operations, physician performance, patient distribution, and medical service trends through interactive visualizations.
+[**View Live Dashboard →**](https://app.powerbi.com/view?r=eyJrIjoiMmZlMWUzMTUtODgzNS00YzIyLWIzZDktMmJmNWIwNWY2ODg0IiwidCI6IjA2ZTY5ZDRmLTU5YTEtNGEzNC05NTc1LTE4ZDk4ZDhiMDRhYiIsImMiOjEwfQ%3D%3D&pageName=37a7697b2a9b000c0a84)
 
 ---
 
-## 🎯 Project Objectives
+## Project Overview
 
-- Analyze outpatient service performance
-- Monitor physician workload and patient volume
-- Compare hospital and department performance
-- Support healthcare management through data-driven insights
+This project demonstrates how healthcare outpatient records can be modeled, cleaned, and visualized in Power BI to support data-driven decision-making. The dashboard consolidates metrics across hospitals, departments, and physicians into a single interactive experience.
 
----
+Key capabilities include:
 
-## 🛠 Technologies
+- **Executive-level summaries** — nationwide outpatient volume, patient distribution, and trend monitoring
+- **Hospital benchmarking** — cross-facility and regional performance comparison with drill-through filters
+- **Physician workload analysis** — outpatient volume, department allocation, and individual performance profiles
 
-- Power BI
-- Power Query
-- DAX
-- Microsoft Excel
+The result is a self-service analytics layer that helps stakeholders move from raw operational data to clear, evidence-based insights without relying on static reports.
 
 ---
 
-## 📊 Dashboard Pages
+## Project Objectives
 
-### 1. Executive Overview
-- Overall outpatient statistics
-- Patient distribution
-- Hospital performance
-- Monthly trends
-
-### 2. Hospital Analysis
-- Hospital comparison
-- Department performance
-- Regional analysis
-
-### 3. Physician Analysis
-- Physician profile
-- Outpatient volume
-- Department distribution
-- Individual performance
+| Objective | Description |
+|-----------|-------------|
+| Performance monitoring | Track outpatient service volume and efficiency across facilities and time periods |
+| Workload visibility | Monitor physician staffing levels and patient load to identify capacity gaps |
+| Comparative analysis | Benchmark hospitals and departments to surface high and low performers |
+| Trend discovery | Reveal seasonal patterns and long-term shifts in medical service demand |
+| Decision support | Equip healthcare managers with interactive tools for resource planning and policy review |
 
 ---
 
-## 📈 Key Insights
+## Tech Stack
 
-- Identify high-performing hospitals
-- Compare physician workloads
-- Discover outpatient service trends
-- Improve resource allocation
-- Support management decision-making
-
----
-
-## 💼 Business Value
-
-This dashboard helps healthcare administrators quickly monitor operational performance, identify trends, and make evidence-based decisions through interactive visual analytics.
+| Category | Tools |
+|----------|-------|
+| Visualization | Microsoft Power BI |
+| Data transformation | Power Query |
+| Data modeling & metrics | DAX (Data Analysis Expressions) |
+| Source preparation | Microsoft Excel |
 
 ---
 
-## 🚀 Live Dashboard
+## Dashboard Preview
 
-👉 **View Interactive Dashboard**
+### Taiwan Healthcare Overview
 
-https://app.powerbi.com/view?r=eyJrIjoiMmZlMWUzMTUtODgzNS00YzIyLWIzZDktMmJmNWIwNWY2ODg0IiwidCI6IjA2ZTY5ZDRmLTU5YTEtNGEzNC05NTc1LTE4ZDk4ZDhiMDRhYiIsImMiOjEwfQ%3D%3D&pageName=37a7697b2a9b000c0a84
+Nationwide outpatient statistics, patient distribution, hospital performance rankings, and monthly trend analysis.
 
---- 
+![Taiwan Healthcare Overview](images/dashboard/全台醫療總覽.png)
 
-## 📷 Dashboard Preview
+### Physician Workforce & Outpatient Load
 
-### 🌍 Executive Overview
+Physician profiles, outpatient volume by provider, department distribution, and individual performance metrics.
 
-![Executive Overview](全台醫療總覽.png)
+![Physician Workforce and Outpatient Load Analysis](images/dashboard/醫師人力與門診負荷分析.png)
+
+### Hospital Analysis (Interactive)
+
+Interactive hospital comparison, department-level performance, and regional breakdown with cross-filtering and drill-through navigation.
+
+![Interactive Hospital Analysis](images/dashboard/醫院分析（互動）.png)
 
 ---
 
-### 🏥 Hospital Analysis
+## Project Structure
 
-![Hospital Analysis](醫院分析（互動）.png)
+```
+Healthcare-Outpatient-Analytics-Dashboard/
+├── README.md                          # Project documentation
+└── images/
+    ├── dashboard/                     # Dashboard page screenshots
+    │   ├── 全台醫療總覽.png
+    │   ├── 醫師人力與門診負荷分析.png
+    │   └── 醫院分析（互動）.png
+    └── doctors/                       # Supplementary physician assets
+        └── README.md
+```
+
+> The Power BI report (`.pbix`) and source datasets are maintained separately. This repository serves as the public-facing project showcase and documentation hub.
 
 ---
 
-### 👨‍⚕️ Physician Analysis
+## Future Improvements
 
-![Physician Analysis](醫師人力與門診負荷分析.png)
+- [ ] **Automated data refresh** — Connect to a live data source or scheduled pipeline to replace manual Excel updates
+- [ ] **Expanded KPI library** — Add metrics such as average wait time, no-show rate, and revenue per visit
+- [ ] **Predictive analytics** — Introduce forecasting models for outpatient demand and staffing needs
+- [ ] **Mobile-optimized layout** — Refine report pages for tablet and phone consumption
+- [ ] **Role-based views** — Create tailored report pages for executives, department heads, and clinical staff
+- [ ] **Open dataset documentation** — Publish data dictionary and field definitions alongside the dashboard
+
+---
+
+## Author
+
+**Shan-Wei Chang (張繕薇)**
+
+- GitHub: [@guan-a311669](https://github.com/guan-a311669)
+- Email: [a311669@gmail.com](mailto:a311669@gmail.com)
+
+---
+
+*Built with Power BI · Healthcare Analytics · Business Intelligence*
