@@ -1,8 +1,10 @@
 # Healthcare Outpatient Analytics Dashboard
 
-An interactive Power BI dashboard that transforms Taiwan outpatient healthcare data into actionable business intelligence for hospital administrators, department managers, and policy analysts.
+An interactive Power BI dashboard that transforms simulated outpatient healthcare data into actionable business intelligence for hospital administrators, department managers, and policy analysts.
 
 [**View Live Dashboard →**](https://app.powerbi.com/view?r=eyJrIjoiMmZlMWUzMTUtODgzNS00YzIyLWIzZDktMmJmNWIwNWY2ODg0IiwidCI6IjA2ZTY5ZDRmLTU5YTEtNGEzNC05NTc1LTE4ZDk4ZDhiMDRhYiIsImMiOjEwfQ%3D%3D&pageName=37a7697b2a9b000c0a84)
+
+> **資料說明 / Data notice:** 本專案使用 AI 產生的模擬門診資料，不含真實病患、醫師或醫院資訊。All data is simulated; hospitals, physicians and patients are fictional.
 
 ---
 
@@ -47,7 +49,7 @@ The result is a self-service analytics layer that helps stakeholders move from r
 
 ### Taiwan Healthcare Overview
 
-Nationwide outpatient statistics, patient distribution, hospital performance rankings, and monthly trend analysis.
+Simulated outpatient statistics, patient distribution, hospital performance rankings, and monthly trend analysis.
 
 ![Taiwan Healthcare Overview](images/dashboard/全台醫療總覽.png)
 
